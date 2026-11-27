@@ -32,3 +32,9 @@ Features:
 - Customer sales ranking
 - Group-based calculations
 - Aggregated reporting
+
+# Day 4
+- Practiced apply() and lambda functions
+- Learned sorting and duplicate handling
+- Studied ETL vs ELT concepts
+- Refactored transformation logic into a separate module
