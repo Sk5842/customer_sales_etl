@@ -1,0 +1,5 @@
+customer_id,name,city,email,order_id,amount
+1,John,London,john@gmail.com,101,100.0
+1,John,London,john@gmail.com,102,200.0
+2,Alice,unkown,alice@gmail.com,103,150.0
+3,Bob,Liverpool,noemail@gmail.com,104,300.0

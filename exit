@@ -1,0 +1,29 @@
+[33mcommit d429c36995a98df6e18bb9a69a766bff031f6d0e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Sk5842 <sk58428914@gmail.com>
+Date:   Fri Nov 27 13:58:58 2026 +0530
+
+    Update README with Day 4 project progress
+
+[33mcommit d66a7ce93ec77f2f76b8df150b88c5f45ba88d48[m
+Author: Sk5842 <sk58428914@gmail.com>
+Date:   Fri Nov 27 13:53:51 2026 +0530
+
+    Refactor transformation into seprate module :
+
+[33mcommit 3c943182477acf30820603305edbef9eb9ad5a2f[m
+Author: Sk5842 <sk58428914@gmail.com>
+Date:   Sat Nov 21 00:36:43 2026 +0530
+
+     Add customer sales ranking analysis
+
+[33mcommit b7dd877a64e0846758be9ba4cf6c48150f1fdc6b[m
+Author: Sk5842 <sk58428914@gmail.com>
+Date:   Thu Nov 19 22:57:35 2026 +0530
+
+     Add customers data cleaned pipline
+
+[33mcommit e1fdfe65a6a6a4ee3551ab2de4e7869a8539beef[m
+Author: Sk5842 <sk58428914@gmail.com>
+Date:   Wed Nov 18 22:56:47 2026 +0530
+
+    Build inital customers sales ETL pipeline

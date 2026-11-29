@@ -1,17 +1,25 @@
 import pandas as pd
-from transformations import calculate_sales_summary as cs
+from transformations import transform_orders,transform_customers,create_sales_summary
 
-#extract
-customers=pd.read_csv("data/customers.csv")
-orders=pd.read_csv("data/orders.csv")
 
-#tansform
-marged= pd.merge(customers,orders,on='customer_id',how='inner')
+def extract():
+    customers=pd.read_csv("data/customers_dirty.csv")
+    orders=pd.read_csv("data/orders.csv")
+    return customers,orders
 
-#summery=(marged.groupby(["customer_id","name"])['amount'].sum().reset_index())  --it was used before ,now sifted on calculate_sales_summary
-summery=cs(marged)
+def load(df):
+    df.to_csv("output/customer_sales_summary.csv",index=False)
+    
 
-#load
-summery.to_csv('output/customers_sales_summery.csv',index=False)
+def main():
+    customers,orders=extract()
+    customers=transform_customers(customers)
+    orders=transform_orders(orders)
+    summary=create_sales_summary(customers,orders)
+    load(summary)
+    print("ETL pipeline execuated sucessfully")
 
-print("ETL pipeline execuated sucessfully!")
+if __name__=="__main__":
+    main()
+
+
