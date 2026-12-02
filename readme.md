@@ -51,3 +51,4 @@ Features:
 - Data validation
 - pd.to_numeric()
 - handling bad records
+- logging the 
