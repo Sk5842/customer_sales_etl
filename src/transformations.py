@@ -10,7 +10,8 @@ def transform_customers(df):
     return df
 
 def transform_orders(df):
-    df["amount"]=df["amount"].astype(float)
+    df["amount"]=pd.to_numeric(df["amount"].astype(float),errors="coerce") # coerce return nan if data is not numrierc 
+    df.dropna(subset=["amount"],inplace=True)  # this will drop the nan got form above 
     return df
 
 def create_sales_summary(customers,orders):

@@ -38,3 +38,16 @@ Features:
 - Learned sorting and duplicate handling
 - Studied ETL vs ELT concepts
 - Refactored transformation logic into a separate module
+
+# Day 5
+- Learned SQL OVER() clause
+- Implemented running totals in Pandas
+- Practiced shift() for lead/lag operations
+- Refactored ETL pipeline into extract, transform, and load functions
+
+# Day 6
+- try / except
+- FileNotFoundError
+- Data validation
+- pd.to_numeric()
+- handling bad records

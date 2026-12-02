@@ -1,17 +1,32 @@
 import pandas as pd
+# importing neccesary user_module 
 from transformations import transform_orders,transform_customers,create_sales_summary
 
 
-def extract():
-    customers=pd.read_csv("data/customers_dirty.csv")
-    orders=pd.read_csv("data/orders.csv")
+def extract():  #fuction designed to get data from source
+    try:         # error handling 
+        customers=pd.read_csv("data/customers_dirty.csv")
+        if customers.empty:   #Data validation
+            print("File is empty")
+    except FileNotFoundError:   # to custom output we used filenotfounderror else every error handle in exception
+        print("File not Found")
+    except Exception as e:
+        print(e)
+
+    try:
+        orders=pd.read_csv("data/orders.csv")
+    except FileNotFoundError:
+        print("File not Found")
+    except Exception as e:
+        print(e)
+    
     return customers,orders
 
-def load(df):
+def load(df): #fuction designed to save data in desired location
     df.to_csv("output/customer_sales_summary.csv",index=False)
     
 
-def main():
+def main():  # this is mainly orchestration where all flow are desingned :  
     customers,orders=extract()
     customers=transform_customers(customers)
     orders=transform_orders(orders)
@@ -19,7 +34,9 @@ def main():
     load(summary)
     print("ETL pipeline execuated sucessfully")
 
-if __name__=="__main__":
+
+
+if __name__=="__main__":     # this method used to run all things inside the main()
     main()
 
 
